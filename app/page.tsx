@@ -1,12 +1,9 @@
-import type { Metadata } from "next";
-import Brief from "./brief";
+import { Review } from "@/components/review/Review";
+import { review } from "@/content/review";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata: Metadata = {
-  title: "Website brief | Project notebook",
-  description: "Prepare the brief for your first two homepage concepts.",
-  robots: { index: false, follow: false },
-};
+export const generateMetadata = () => pageMeta(review.title, review.intro);
 
-export default function Home() {
-  return <Brief />;
+export default function Page() {
+  return <Review />;
 }

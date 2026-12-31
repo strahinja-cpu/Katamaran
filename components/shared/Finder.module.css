@@ -1,0 +1,193 @@
+.finder {
+  display: grid;
+  gap: 2rem;
+  --line: var(--finder-line, var(--rule));
+  --soft: var(--finder-soft, var(--ink-soft));
+}
+.finder > * {
+  min-width: 0;
+}
+.regions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+  margin-bottom: 0.75rem;
+}
+@media (max-width: 39.99rem) {
+  .regions {
+    flex-wrap: nowrap;
+    margin-inline: calc(var(--gutter) * -1);
+    padding-inline: var(--gutter);
+    overflow-x: auto;
+    scrollbar-width: none;
+    scroll-padding-inline: var(--gutter);
+  }
+  .regions button {
+    flex: none;
+  }
+}
+.regions button {
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  text-align: left;
+}
+.regions button:hover {
+  border-bottom-color: var(--line);
+}
+.regions button[aria-pressed="true"] {
+  font-weight: 600;
+  border-bottom-color: currentColor;
+}
+.panel {
+  margin-top: 1.5rem;
+}
+.panel > * + * {
+  margin-top: 0.6rem;
+}
+.panel > p {
+  max-width: 60ch;
+}
+.name {
+  font-size: var(--step-3);
+}
+.title {
+  font: italic 400 var(--step-1) / 1.35 var(--serif);
+}
+.kind {
+  color: var(--soft);
+}
+.question {
+  font: 400 var(--step-1) / 1.4 var(--serif);
+}
+.label {
+  font-weight: 600;
+}
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+}
+.topics button,
+.empty button {
+  min-height: 2.5rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-align: left;
+}
+.search label {
+  font-weight: 600;
+}
+.search input {
+  width: 100%;
+  min-height: 3.1rem;
+  margin-top: 0.4rem;
+  padding: 0.6rem 0.8rem;
+  border: 1.5px solid var(--finder-strong, #7d8a8f);
+  border-radius: 3px;
+  background: var(--finder-field, #fffdf6);
+  color: var(--finder-ink, var(--ink));
+}
+.search input::placeholder {
+  color: var(--soft);
+  opacity: 1;
+}
+.search p {
+  margin-top: 0.4rem;
+  font-size: var(--step--1);
+  color: var(--soft);
+}
+.empty {
+  padding-block: 1.5rem;
+}
+.list {
+  display: grid;
+  gap: 1.75rem 2.5rem;
+  margin-top: 1.5rem;
+}
+.stage ul {
+  margin-top: 0.35rem;
+}
+.stage li button {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+  width: 100%;
+  min-height: 2.75rem;
+  align-items: center;
+  padding: 0.35rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: none;
+  text-align: left;
+}
+.stage li small {
+  font-size: var(--step--1);
+  color: var(--soft);
+}
+.stage li button:hover span {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.stage li button[aria-pressed="true"] span {
+  font-weight: 700;
+}
+.stage li button[aria-pressed="true"] {
+  box-shadow: inset 0 2px 0 -0.5px currentColor;
+}
+/* Where the list is out of sight of the panel, the answer opens under the name itself. */
+.inline {
+  padding: 0.25rem 0 1.1rem;
+  font: 400 var(--step-1) / 1.4 var(--serif);
+}
+.words summary {
+  min-height: 2.75rem;
+  padding-block: 0.6rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+.words p {
+  max-width: 70ch;
+  padding-block: 0.5rem 1rem;
+}
+@media (min-width: 60rem) {
+  .panel {
+    min-height: 13.5rem;
+  }
+  .finder[data-layout="guide"] {
+    grid-template-columns: minmax(0, 1fr) 23rem;
+    column-gap: 3.5rem;
+  }
+  .finder[data-layout="guide"] .listSide {
+    position: sticky;
+    top: 1.5rem;
+    align-self: start;
+    max-height: calc(100vh - 3rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 0.25rem 0.75rem 0.25rem 0.25rem;
+  }
+  .finder[data-layout="guide"] .inline {
+    display: none;
+  }
+  .words {
+    grid-column: 1 / -1;
+  }
+  .finder[data-layout="chart"] .list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .finder[data-layout="chart"] .search {
+    max-width: 28rem;
+  }
+}
+@media (min-width: 40rem) and (max-width: 59.99rem) {
+  .list {
+    grid-template-columns: 1fr 1fr;
+  }
+}

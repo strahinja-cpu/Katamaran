@@ -1,0 +1,38 @@
+.survey {
+  min-height: calc(100svh - 4.5rem);
+  padding: 2rem var(--gutter) 5rem;
+}
+.survey h1 {
+  font-size: var(--step-5);
+  letter-spacing: -0.025em;
+  line-height: 1;
+}
+.survey h1 + p {
+  margin: 1rem 0 2rem;
+  font-size: var(--step-1);
+}
+.survey:not([data-phase="start"]) h1 {
+  margin-bottom: 1.5rem;
+  font: 600 var(--step-0) / 1.4 var(--sans);
+  letter-spacing: 0;
+}
+.after {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+@media (min-width: 60rem) {
+  .survey {
+    display: grid;
+    grid-template-columns: 4fr minmax(0, 44rem) 1fr;
+    gap: 4rem;
+    align-items: start;
+    padding-block: 5rem 8rem;
+  }
+  .survey[data-phase="start"] {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    align-content: center;
+    padding-left: 18vw;
+  }
+}

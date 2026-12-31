@@ -1,0 +1,211 @@
+[
+  {
+    "id": "confluence",
+    "region": "01",
+    "topics": ["belgrade", "vinca"],
+    "place": {
+      "en": "Belgrade",
+      "sr": "Beograd"
+    },
+    "title": {
+      "en": "Two rivers, one departure",
+      "sr": "Polazak sa ušća"
+    },
+    "highlight": {
+      "en": "Look down from Kalemegdan at the meeting of the Sava and the Danube. Tomorrow morning, you could see the same skyline from the deck.",
+      "sr": "Sa Kalemegdana se vidi gde se Sava uliva u Dunav. Sutradan ujutru, isti obris grada mogli biste da gledate sa palube."
+    },
+    "reverse": {
+      "title": {
+        "en": "Back at the confluence",
+        "sr": "Ponovo na ušću"
+      },
+      "highlight": {
+        "en": "The last bend brings Belgrade into view. Look for Kalemegdan above the point where the Sava meets the Danube.",
+        "sr": "Posle poslednje okuke ukazuje se Beograd. Iznad mesta gde se Sava uliva u Dunav potražite Kalemegdan."
+      }
+    }
+  },
+  {
+    "id": "fortress",
+    "region": "01",
+    "topics": ["smederevo", "golubac"],
+    "place": {
+      "en": "Golubac Fortress",
+      "sr": "Golubačka tvrđava"
+    },
+    "title": {
+      "en": "Towers at the water’s edge",
+      "sr": "Kule na samoj obali"
+    },
+    "highlight": {
+      "en": "From the deck, follow the walls from the waterline up the slope. A bend in the river changes which tower catches the light.",
+      "sr": "Sa palube pratite kako se zidine penju od vode uz padinu. Iza svake okuke svetlost pada na drugu kulu."
+    }
+  },
+  {
+    "id": "gorge",
+    "region": "01",
+    "topics": ["lepenski-vir", "iron-gates", "tabula-traiana", "kladovo", "prahovo"],
+    "place": {
+      "en": "Iron Gates · Đerdap",
+      "sr": "Đerdapska klisura"
+    },
+    "title": {
+      "en": "A narrow strip of sky",
+      "sr": "Traka neba između stena"
+    },
+    "highlight": {
+      "en": "Watch the cliffs draw together. For a moment the river, its reflection and a strip of sky fill the entire view.",
+      "sr": "Dok se obale približavaju, u vidnom polju ostaju samo stene, njihov odraz u reci i uska traka neba."
+    }
+  },
+  {
+    "id": "lower",
+    "region": "02",
+    "topics": ["vidin", "ruse", "silistra", "braila", "tulcea"],
+    "place": {
+      "en": "Lower Danube · Ruse",
+      "sr": "Donji Dunav · Ruse"
+    },
+    "title": {
+      "en": "A walk before the next bend",
+      "sr": "Šetnja pre sledeće okuke"
+    },
+    "highlight": {
+      "en": "If a stop in Ruse is possible, leave the riverfront for a short walk through town. What would you look for first, a café table or a street worth photographing?",
+      "sr": "Ako se ukaže prilika za predah u Ruseu, od keja biste mogli da prošetate do centra. Šta biste prvo potražili, sto u kafiću ili ulicu koju vredi fotografisati?"
+    }
+  },
+  {
+    "id": "delta",
+    "region": "02",
+    "topics": ["delta", "sulina"],
+    "place": {
+      "en": "Danube Delta · Sulina",
+      "sr": "Delta Dunava · Sulina"
+    },
+    "title": {
+      "en": "Where the reeds give way to sea",
+      "sr": "Gde trska ustupa mesto moru"
+    },
+    "highlight": {
+      "en": "Near Sulina, look past the reed beds for the first open horizon. Here the Danube meets the Black Sea.",
+      "sr": "Kod Suline pogled preko trske dopire do otvorenog horizonta. Ovde Dunav susreće Crno more."
+    },
+    "reverse": {
+      "title": {
+        "en": "The riverbanks return",
+        "sr": "Ponovo između obala"
+      },
+      "highlight": {
+        "en": "At Sulina, the Black Sea gives way to the Danube. A horizon of open water becomes a line of reeds.",
+        "sr": "Kod Suline sa Crnog mora ulazimo u Dunav. Umesto morske pučine, pred nama se pojavljuje pojas trske."
+      }
+    }
+  },
+  {
+    "id": "coast",
+    "region": "03",
+    "topics": ["black-sea", "nessebar"],
+    "place": {
+      "en": "Black Sea · Nessebar",
+      "sr": "Crno more · Nesebar"
+    },
+    "title": {
+      "en": "A town on a small peninsula",
+      "sr": "Grad na malom poluostrvu"
+    },
+    "highlight": {
+      "en": "Out on the Black Sea, a cluster of roofs stands out against the water. Nessebar’s old town is one of the places being considered for a visit.",
+      "sr": "Na obali Crnog mora iznad vode se izdvaja splet krovova. Stari grad u Nesebaru jedno je od mesta koja razmatramo za obilazak."
+    }
+  },
+  {
+    "id": "strait",
+    "region": "03",
+    "topics": ["bosphorus", "istanbul"],
+    "place": {
+      "en": "Bosphorus · Istanbul",
+      "sr": "Bosfor · Istanbul"
+    },
+    "title": {
+      "en": "The city on both sides",
+      "sr": "Grad na obe obale"
+    },
+    "highlight": {
+      "en": "Follow a ferry with your eyes as it crosses the strait. Behind it, the skyline of one bank gives way to the other.",
+      "sr": "Ispratite pogledom trajekt koji prelazi moreuz. Iza njega se, umesto obrisa jedne obale, pojavljuje druga."
+    }
+  },
+  {
+    "id": "passage",
+    "region": "03",
+    "topics": ["marmara", "dardanelles", "aegean"],
+    "place": {
+      "en": "Sea of Marmara · Dardanelles",
+      "sr": "Mramorno more · Dardaneli"
+    },
+    "title": {
+      "en": "The way into the Aegean",
+      "sr": "Prema Egejskom moru"
+    },
+    "highlight": {
+      "en": "Beyond the Sea of Marmara, the shores draw close again at the Dardanelles. Watch for the moment the Aegean opens ahead.",
+      "sr": "Posle Mramornog mora obale se ponovo približavaju kod Dardanela. Na izlazu iz moreuza otvara se pogled na Egejsko more."
+    },
+    "reverse": {
+      "title": {
+        "en": "Through the Dardanelles",
+        "sr": "Kroz Dardanele"
+      },
+      "highlight": {
+        "en": "From the Aegean, follow the narrowing water between the shores of the Dardanelles towards the Sea of Marmara.",
+        "sr": "Iz Egejskog mora put vodi između sve bližih obala Dardanela prema Mramornom moru."
+      }
+    }
+  },
+  {
+    "id": "islands",
+    "region": "04",
+    "topics": [
+      "hilandar",
+      "athos",
+      "kakovo",
+      "zygos",
+      "philippi",
+      "thessaloniki",
+      "kavala",
+      "amphipolis",
+      "samothrace",
+      "lemnos",
+      "thasos",
+      "halkidiki",
+      "ouranoupoli",
+      "ammouliani",
+      "stagira"
+    ],
+    "place": {
+      "en": "Greek islands and coast",
+      "sr": "Grčka ostrva i obala"
+    },
+    "title": {
+      "en": "Time to stay a little longer",
+      "sr": "Vreme da se malo duže zadržimo"
+    },
+    "highlight": {
+      "en": "A swim if conditions allow, a walk along the quay, or a book on deck. Which would you choose for a quiet afternoon in Greece? The final harbour is still open.",
+      "sr": "Plivanje ako uslovi dozvole, šetnja rivom ili knjiga na palubi. Kako biste proveli mirno popodne u Grčkoj? Završna luka još nije odabrana."
+    },
+    "reverse": {
+      "title": {
+        "en": "Meet in a Greek harbour",
+        "sr": "Susret u grčkoj luci"
+      },
+      "highlight": {
+        "en": "The journey north could begin with time to settle aboard, explore the coast and meet your fellow travellers. The starting harbour is still open.",
+        "sr": "Pre puta ka severu bilo bi vremena da se smestite na brodu, istražite obalu i upoznate saputnike. Polazna luka još nije odabrana."
+      }
+    }
+  }
+]

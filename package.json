@@ -6,12 +6,15 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "biome lint app tools next.config.ts",
+    "lint": "biome lint app components config content lib tools tests next.config.ts proxy.ts",
     "check:skills": "node tools/check-skills.mjs",
     "preview:check": "node tools/capture.mjs",
     "typecheck": "next typegen && tsc --noEmit",
     "setup:skills": "node tools/install-skills.mjs",
-    "format": "biome format --write app tools next.config.ts"
+    "format": "biome format --write app components config content lib tools tests next.config.ts proxy.ts",
+    "test": "playwright test",
+    "build:content": "node tools/build-content.mjs",
+    "review:shots": "node tools/review-shots.mjs"
   },
   "dependencies": {
     "next": "16.5.3",
@@ -20,11 +23,12 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.12",
     "@playwright/test": "1.66.1",
     "@types/node": "20.19.43",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "typescript": "5.9.3",
-    "@biomejs/biome": "2.6.12"
+    "sharp": "0.35.6",
+    "typescript": "5.9.3"
   }
 }

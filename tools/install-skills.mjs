@@ -1,9 +1,11 @@
 // Run separately from the offline starter. Limit writes to project skills.
 // Review upstream content and the resulting diff before committing.
-import { existsSync, lstatSync, readFileSync } from "node:fs";
+
 import { spawnSync } from "node:child_process";
+import { existsSync, lstatSync, readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+
 if (resolve(".") !== resolve(dirname(fileURLToPath(import.meta.url)), ".."))
   throw Error("Run from the project root.");
 const [major, minor] = process.versions.node.split(".").map(Number);

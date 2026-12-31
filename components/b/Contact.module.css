@@ -1,0 +1,54 @@
+.grid {
+  display: grid;
+}
+.grid section {
+  padding: 3rem var(--gutter);
+}
+.grid h2 {
+  font-size: var(--step-3);
+}
+.grid h2 + p {
+  margin: 1rem 0 1.75rem;
+  max-width: 50ch;
+}
+.grid form + a {
+  margin-top: 1.5rem;
+}
+.grid .status {
+  background: var(--turquoise-deep);
+  color: #fbf9f0;
+  --focus: var(--glass);
+}
+.data {
+  padding: 0 var(--gutter) 5rem;
+}
+.data > div {
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+.data dt {
+  font: 500 var(--step-2) / 1.2 var(--serif);
+}
+.data dd {
+  margin-top: 0.5rem;
+  max-width: 60ch;
+}
+@media (min-width: 60rem) {
+  .grid {
+    grid-template-columns: 5fr 7fr;
+  }
+  .grid section {
+    padding-block: 5.5rem 7rem;
+  }
+  .grid section + section {
+    padding-left: 5rem;
+    background: var(--paper-deep);
+    scroll-margin-top: 0;
+  }
+  .data > div {
+    display: grid;
+    grid-template-columns: 4fr 8fr;
+    gap: 3rem;
+    padding-block: 2rem;
+  }
+}

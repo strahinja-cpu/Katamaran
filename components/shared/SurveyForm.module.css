@@ -1,0 +1,211 @@
+/* Colours come from --f-* set by each version. */
+.start,
+.form,
+.done {
+  scroll-margin-top: 6rem;
+}
+.head {
+  scroll-margin-top: 6rem;
+}
+.start {
+  display: grid;
+  gap: 2rem;
+}
+.start p + p {
+  margin-top: 1rem;
+}
+.start > div:first-child {
+  max-width: 60ch;
+}
+.notice {
+  font-weight: 600;
+}
+.start .primary {
+  margin-top: 1.25rem;
+}
+.primary,
+.secondary {
+  min-height: 3.1rem;
+  padding: 0.65rem 1.5rem;
+  border: 1.5px solid var(--f-accent);
+  border-radius: 3px;
+  font-weight: 600;
+}
+.primary {
+  background: var(--f-accent);
+  color: var(--f-on-accent);
+}
+.primary:hover {
+  background: var(--f-accent-hover);
+  border-color: var(--f-accent-hover);
+}
+.secondary {
+  background: none;
+  border-color: var(--f-line-strong);
+  color: var(--f-ink);
+}
+.secondary:hover {
+  border-color: currentColor;
+}
+.count {
+  color: var(--f-soft);
+}
+.stepTitle {
+  margin-top: 0.25rem;
+  font-size: var(--step-3);
+}
+.meter {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.35rem;
+  max-width: 22rem;
+  margin-top: 1.25rem;
+}
+.meter span {
+  height: 3px;
+  background: var(--f-line);
+}
+.meter span[data-on] {
+  background: var(--f-accent);
+}
+.question {
+  display: grid;
+  gap: 1rem;
+  padding-block: clamp(1.75rem, 3vw, 2.75rem);
+  border-bottom: 1px solid var(--f-line);
+  scroll-margin-top: 5rem;
+}
+.legend {
+  display: block;
+  font: 500 var(--step-1) / 1.3 var(--serif);
+  text-wrap: balance;
+}
+.optional {
+  color: var(--f-soft);
+  font: 400 var(--step--1) / 1.3 var(--sans);
+}
+.note {
+  margin-top: 0.5rem;
+  font-size: var(--step--1);
+  color: var(--f-soft);
+}
+.error {
+  margin-top: 0.5rem;
+  color: var(--f-error);
+  font-weight: 600;
+}
+.group + .group {
+  margin-top: 1.5rem;
+}
+.groupName {
+  margin-bottom: 0.35rem;
+  font-size: var(--step--1);
+  color: var(--f-soft);
+}
+.options {
+  display: grid;
+  gap: 0 2rem;
+}
+.option {
+  display: grid;
+  grid-template-columns: 1.35rem 1fr;
+  gap: 0.75rem;
+  align-items: start;
+  padding: 0.7rem 0.5rem 0.7rem 0;
+  min-height: 2.9rem;
+  cursor: pointer;
+}
+.option:hover span {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.option[data-off] {
+  color: var(--f-soft);
+  cursor: default;
+}
+.option[data-off]:hover span {
+  text-decoration: none;
+}
+.option input {
+  width: 1.3rem;
+  height: 1.3rem;
+  margin: 0.15rem 0 0;
+  accent-color: var(--f-accent);
+}
+.option:has(input:checked) span {
+  font-weight: 600;
+}
+.form select,
+.form textarea {
+  width: 100%;
+  max-width: 34rem;
+  min-height: 3rem;
+  padding: 0.7rem 0.8rem;
+  border: 1.5px solid var(--f-line-strong);
+  border-radius: 3px;
+  background-color: var(--f-field);
+  color: var(--f-ink);
+}
+.form textarea {
+  max-width: none;
+  resize: vertical;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+.small {
+  font-size: var(--step--1);
+  color: var(--f-soft);
+  flex-basis: 100%;
+}
+.done > p {
+  margin-top: 1rem;
+  max-width: 60ch;
+}
+.review {
+  margin-top: 1.5rem;
+  border-block: 1px solid var(--f-line);
+}
+.review summary {
+  min-height: 3rem;
+  padding-block: 0.75rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+.review dl > div {
+  padding-block: 0.75rem;
+  border-top: 1px solid var(--f-line);
+}
+.review dt {
+  font-size: var(--step--1);
+  color: var(--f-soft);
+}
+@media (min-width: 40rem) {
+  .options[data-long] {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 60rem) {
+  .start[data-layout="wide"] {
+    grid-template-columns: 7fr 4fr;
+    gap: 5rem;
+    align-items: end;
+  }
+  .form[data-layout="wide"] .question {
+    grid-template-columns: 4fr 7fr;
+    gap: 5rem;
+  }
+  .small {
+    flex-basis: auto;
+    margin-left: 1rem;
+  }
+  .review dl > div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+}

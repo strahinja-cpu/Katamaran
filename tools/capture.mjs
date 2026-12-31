@@ -1,9 +1,10 @@
 // Launch a clean browser context for each width. Do not submit forms.
-import { chromium } from "@playwright/test";
-import { AxeBuilder } from "@axe-core/playwright";
-import { mkdir, writeFile } from "node:fs/promises";
+
 import { existsSync } from "node:fs";
+import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { AxeBuilder } from "@axe-core/playwright";
+import { chromium } from "@playwright/test";
 
 const target = new URL(process.argv[2] ?? "http://127.0.0.1:3000/");
 const label = process.argv[3] ?? "home";

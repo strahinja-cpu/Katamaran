@@ -1,0 +1,184 @@
+.bar {
+  position: sticky;
+  top: calc(var(--stage-top) + var(--stage-h) - var(--bar));
+  z-index: 5;
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr) 2.75rem auto;
+  align-items: stretch;
+  height: var(--bar);
+  margin-top: calc(var(--bar) * -1);
+  background: var(--navy);
+  color: var(--paper);
+  --focus: var(--glass);
+}
+.step,
+.where {
+  border: 0;
+  background: none;
+  padding: 0;
+}
+.step {
+  display: grid;
+  place-items: center;
+}
+.step:hover {
+  background: var(--navy-soft);
+}
+.where {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  overflow: hidden;
+  text-align: left;
+  white-space: nowrap;
+}
+.count {
+  font-size: 0.85rem;
+  color: #b9cbd4;
+}
+.name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font: 500 1.05rem / 1.2 var(--serif);
+}
+.survey {
+  display: grid;
+  place-items: center;
+  padding: 0 1rem;
+  background: var(--glass);
+  color: var(--navy);
+  font-weight: 600;
+  text-decoration: none;
+  --focus: var(--navy);
+}
+.survey:focus-visible {
+  outline-offset: -5px;
+}
+.ruler {
+  display: none;
+}
+.index {
+  position: absolute;
+  inset: 100% 0 auto;
+  max-height: calc(100svh - var(--stage-h));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0.5rem var(--gutter) 1rem;
+  background: var(--navy);
+  border-top: 1px solid var(--navy-soft);
+}
+.index[hidden] {
+  display: none;
+}
+.index a {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  min-height: 2.75rem;
+  text-decoration: none;
+  font: 500 1.1rem / 1.2 var(--serif);
+}
+.index b {
+  width: 1ch;
+  font: 600 0.85rem / 1 var(--sans);
+  color: var(--glass);
+}
+.index a[aria-current] {
+  color: var(--glass);
+}
+.settings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--navy-soft);
+}
+@media (min-width: 60rem) {
+  .bar {
+    grid-template-columns: minmax(0, 1fr) 2.75rem 2.75rem;
+    grid-area: 1 / 1;
+    align-self: start;
+    margin: 0 0 0 var(--column);
+    padding: 0 1.5rem;
+  }
+  .where,
+  .survey {
+    display: none;
+  }
+  .ruler {
+    display: block;
+    order: -1;
+    padding-right: 5rem;
+  }
+  .ruler ol {
+    position: relative;
+    height: 100%;
+    margin-left: 0.75rem;
+  }
+  .ruler ol::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 1.55rem;
+    border-top: 2px dotted rgb(248 245 235 / 0.45);
+  }
+  .ruler li {
+    position: absolute;
+    top: 0;
+  }
+  .ruler a {
+    position: absolute;
+    left: -1rem;
+    top: 0.55rem;
+    display: grid;
+    justify-items: center;
+    width: 2rem;
+    text-decoration: none;
+  }
+  .ruler b {
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background: var(--navy);
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .ruler a:hover b,
+  .ruler a:focus-visible b {
+    background: var(--navy-soft);
+  }
+  .ruler a[data-passed] b {
+    color: var(--glass);
+  }
+  .ruler a[aria-current] b {
+    background: var(--gold);
+    color: var(--navy);
+  }
+  .ruler span {
+    position: absolute;
+    top: 2.1rem;
+    font-size: 0.85rem;
+    line-height: 1.3;
+    white-space: nowrap;
+    opacity: 0;
+  }
+  .ruler a:hover span,
+  .ruler a:focus-visible span,
+  .ruler a[aria-current] span {
+    opacity: 1;
+  }
+  .ruler ol:has(a:hover) a[aria-current]:not(:hover) span {
+    opacity: 0;
+  }
+}
+@media (max-height: 30rem) and (orientation: landscape) {
+  .bar {
+    position: relative;
+    top: 0;
+    margin: calc(var(--bar) * -1) 0 0;
+  }
+}

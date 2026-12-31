@@ -1,0 +1,157 @@
+:root {
+  --navy: #09243b;
+  --navy-deep: #061a2b;
+  --navy-soft: #17374f;
+  --paper: #f8f5eb;
+  --paper-deep: #ece7d6;
+  --turquoise: #087b79;
+  --turquoise-deep: #065f60;
+  --glass: #72d8cb;
+  --gold: #c6a15d;
+  --ink: #0c2a42;
+  --ink-soft: #47596a;
+  --rule: #cfc9b6;
+  --error: #9c2f1b;
+
+  --serif: var(--font-serif-ext), var(--font-serif), Georgia, serif;
+  --sans: var(--font-sans-ext), var(--font-sans), system-ui, sans-serif;
+
+  --step--1: 0.9rem;
+  --step-0: 1.0625rem;
+  --step-1: clamp(1.2rem, 1.12rem + 0.35vw, 1.4rem);
+  --step-2: clamp(1.45rem, 1.3rem + 0.7vw, 1.9rem);
+  --step-3: clamp(1.85rem, 1.5rem + 1.5vw, 2.75rem);
+  --step-4: clamp(2.35rem, 1.7rem + 2.8vw, 4.1rem);
+  --step-5: clamp(2.75rem, 1.6rem + 5vw, 6rem);
+
+  --gutter: clamp(1.25rem, 5vw, 5rem);
+  --wide: 88rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  background: var(--paper);
+  /* keeps focused and linked parts clear of a fixed header */
+  --lead: 4rem;
+  scroll-padding-top: var(--lead);
+}
+@media (prefers-reduced-motion: no-preference) {
+  /* set once the page has settled, so a shared link lands at once instead of gliding there */
+  html[data-ready] {
+    scroll-behavior: smooth;
+  }
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: 400 var(--step-0) / 1.6 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+fieldset {
+  margin: 0;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--serif);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+img {
+  height: auto;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+button,
+a,
+label,
+summary {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgb(114 216 203 / 0.3);
+}
+fieldset {
+  border: 0;
+  padding: 0;
+  min-width: 0;
+}
+:focus-visible {
+  outline: 3px solid var(--focus, var(--turquoise));
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+[tabindex="-1"]:focus {
+  outline: none;
+}
+::selection {
+  background: var(--glass);
+  color: var(--navy);
+}
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skipLink {
+  position: fixed;
+  z-index: 100;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.7rem 1rem;
+  background: var(--navy);
+  color: var(--paper);
+  transform: translateY(-200%);
+}
+.skipLink:focus {
+  transform: none;
+}

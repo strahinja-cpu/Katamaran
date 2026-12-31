@@ -1,0 +1,68 @@
+.form,
+.done {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 34rem;
+}
+.done {
+  min-height: 17rem;
+  align-content: start;
+}
+.doneTitle {
+  font: 500 var(--step-2) / 1.2 var(--serif);
+}
+.notice {
+  font-weight: 600;
+}
+.form label {
+  display: block;
+  font-weight: 600;
+}
+.form input[type="email"] {
+  width: 100%;
+  min-height: 3.1rem;
+  margin-top: 0.4rem;
+  padding: 0.6rem 0.8rem;
+  border: 1.5px solid var(--f-line-strong);
+  border-radius: 3px;
+  background: var(--f-field);
+  color: var(--f-ink);
+}
+.form input[aria-invalid] {
+  border-color: var(--f-error);
+}
+.form .consent {
+  display: grid;
+  grid-template-columns: 1.35rem 1fr;
+  gap: 0.75rem;
+  padding-block: 0.35rem;
+  font-weight: 400;
+  cursor: pointer;
+}
+.consent input {
+  width: 1.3rem;
+  height: 1.3rem;
+  margin: 0.15rem 0 0;
+  accent-color: var(--f-accent);
+}
+.error {
+  margin-top: 0.4rem;
+  color: var(--f-error);
+  font-weight: 600;
+}
+.form button,
+.done button {
+  justify-self: start;
+  min-height: 3.1rem;
+  padding: 0.65rem 1.5rem;
+  border: 1.5px solid var(--f-ink);
+  border-radius: 3px;
+  background: none;
+  color: var(--f-ink);
+  font-weight: 600;
+}
+.form button:hover,
+.done button:hover {
+  background: var(--f-ink);
+  color: var(--f-bg);
+}

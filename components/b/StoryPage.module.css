@@ -1,0 +1,85 @@
+.head {
+  padding: 1.5rem var(--gutter) 2rem;
+}
+.head h1 {
+  margin-top: 1.5rem;
+  max-width: 14em;
+  font-size: var(--step-5);
+  letter-spacing: -0.025em;
+  line-height: 1;
+}
+.head h1 + p {
+  margin-top: 1rem;
+  max-width: 44ch;
+  font: italic 400 var(--step-1) / 1.4 var(--serif);
+}
+.art img {
+  max-height: 78vh;
+  object-fit: cover;
+}
+.art figcaption {
+  padding-inline: var(--gutter);
+}
+.body {
+  display: grid;
+  gap: 3rem;
+  padding: 2.5rem var(--gutter) 4rem;
+}
+.text {
+  font: 400 clamp(1.15rem, 1.05rem + 0.35vw, 1.35rem) / 1.65 var(--serif);
+  max-width: 62ch;
+}
+.text p + p {
+  margin-top: 1.2em;
+}
+.text p:first-child {
+  font-size: 1.2em;
+  line-height: 1.5;
+}
+.body aside {
+  display: grid;
+  gap: 2rem;
+  align-content: start;
+}
+.body aside section {
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+}
+.body aside h2 {
+  font: 600 var(--step-0) / 1.4 var(--sans);
+  letter-spacing: 0;
+}
+.body aside p {
+  margin-top: 0.5rem;
+}
+.source {
+  display: inline-block;
+  padding-block: 0.5rem;
+}
+.next {
+  padding: 3rem var(--gutter);
+  background: var(--paper-deep);
+}
+.next a {
+  display: inline-block;
+  margin-top: 0.4rem;
+  font: 500 var(--step-4) / 1.1 var(--serif);
+  text-decoration-thickness: 2px;
+}
+@media (min-width: 60rem) {
+  .head {
+    padding-block: 2.5rem 3rem;
+  }
+  .head h1 {
+    margin-top: 2.5rem;
+  }
+  .body {
+    grid-template-columns: 7fr 3.5fr;
+    gap: 7vw;
+    padding: 4rem var(--gutter) 7rem max(var(--gutter), 14vw);
+  }
+  .next {
+    padding-block: 5rem;
+    padding-left: max(var(--gutter), 14vw);
+  }
+}

@@ -1,0 +1,12 @@
+.figure {
+  position: relative;
+}
+.figure img {
+  width: 100%;
+  background: #8aa79f;
+}
+.figure figcaption {
+  margin-top: 0.5rem;
+  font-size: var(--step--1);
+  color: var(--caption, var(--ink-soft));
+}

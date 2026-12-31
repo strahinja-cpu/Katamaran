@@ -1,0 +1,194 @@
+.map {
+  container-type: inline-size;
+}
+.frame {
+  position: relative;
+  aspect-ratio: 5200 / 2850;
+  overflow: hidden;
+  background: #cfd8ae;
+}
+.world {
+  position: absolute;
+  inset: 0;
+  transform-origin: 0 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .world {
+    transition: transform 0.7s cubic-bezier(0.3, 0, 0.2, 1);
+  }
+}
+.world img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+.world .tile {
+  inset: auto;
+}
+.world > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.casing,
+.line {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+.casing {
+  stroke: rgb(9 36 59 / 0.55);
+  stroke-width: 5px;
+}
+.line {
+  stroke: #fffdf5;
+  stroke-width: 2px;
+}
+/* Counter-scaling keeps numbers and names the same size at every zoom. */
+.stop,
+.dot,
+.boat {
+  position: absolute;
+  transform: translate(-50%, -50%) scale(calc(1 / var(--zoom)));
+}
+.stop,
+.dot {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  --focus: var(--navy);
+}
+.stop b {
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1;
+  box-shadow: 0 0 0 2px #fffdf5;
+}
+.stop:hover b,
+.stop[aria-pressed="true"] b {
+  background: var(--gold);
+  color: var(--navy);
+}
+.stop span,
+.dot span {
+  position: absolute;
+  z-index: 1;
+  padding: 0.05rem 0.4rem;
+  background: var(--paper);
+  color: var(--navy);
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+}
+.stop:hover span,
+.stop:focus-visible span,
+.stop[aria-pressed="true"] span,
+.dot:hover span,
+.dot:focus-visible span,
+.dot[aria-pressed="true"] span {
+  opacity: 1;
+}
+.stop:hover,
+.stop:focus-visible,
+.dot:hover,
+.dot:focus-visible {
+  z-index: 3;
+}
+.stop[aria-pressed="true"],
+.dot[aria-pressed="true"] {
+  z-index: 2;
+}
+.stop span,
+.dot span {
+  bottom: 100%;
+}
+.stop[data-side="below"] span {
+  top: 100%;
+  bottom: auto;
+}
+.stop[data-side="right"] span {
+  left: 100%;
+  bottom: auto;
+}
+.stop[data-side="left"] span {
+  right: 100%;
+  bottom: auto;
+}
+.dot::before {
+  content: "";
+  width: 0.85rem;
+  height: 0.85rem;
+  border: 2px solid var(--navy);
+  border-radius: 50%;
+  background: var(--paper);
+}
+.dot[data-kind="visit"]::before,
+.dot[data-kind="land"]::before,
+.dot[data-kind="endpoint"]::before {
+  background: var(--navy);
+  border-color: var(--paper);
+}
+.dot[data-kind="land"]::before {
+  border-radius: 2px;
+}
+.dot:hover::before,
+.dot[aria-pressed="true"]::before {
+  background: var(--gold);
+  border-color: var(--navy);
+}
+.boat {
+  width: 1.15rem;
+  height: 2.3rem;
+  pointer-events: none;
+}
+.boat svg {
+  width: 100%;
+  height: 100%;
+}
+.map figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1.5rem;
+  margin-top: 0.6rem;
+  font-size: var(--step--1);
+  color: var(--caption, var(--ink-soft));
+}
+@container (min-width: 52rem) {
+  .stop span {
+    opacity: 1;
+  }
+}
+@container (max-width: 34rem) {
+  .stop b {
+    width: 1.25rem;
+    height: 1.25rem;
+    font-size: 0.75rem;
+  }
+  .stop {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+  .stop span,
+  .dot span {
+    font-size: 0.8rem;
+  }
+}

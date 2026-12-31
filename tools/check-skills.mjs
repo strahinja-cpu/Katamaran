@@ -1,7 +1,9 @@
 // Verify project files separately from Git history and runtime discovery.
-import fs from "node:fs";
+
 import { spawnSync } from "node:child_process";
+import fs from "node:fs";
 import path from "node:path";
+
 const local = ["site-directions", "site-build", "site-review"];
 const upstream = ["frontend-design", "web-design-guidelines", "vercel-react-best-practices"];
 const localOnly = process.argv.includes("--local");

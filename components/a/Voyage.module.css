@@ -1,0 +1,424 @@
+.voyage {
+  --stage-top: 0px;
+  --bar: 3rem;
+  --depart: 72svh;
+  --stage-h: max(33svh, 12.5rem);
+  --arrive: calc(var(--stage-h) + 1.5rem);
+  position: relative;
+  background: var(--paper);
+}
+.stage {
+  position: sticky;
+  z-index: 2;
+  top: var(--stage-top);
+  height: var(--stage-h);
+  background: var(--paper);
+}
+.picture {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.picture canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+.ahead,
+.wake {
+  fill: none;
+  stroke-linejoin: round;
+}
+.ahead {
+  stroke: #fffdf5;
+  stroke-width: calc(2.2px * var(--u, 1));
+  stroke-linecap: round;
+  stroke-dasharray: calc(0.1px * var(--u, 1)) calc(9px * var(--u, 1));
+  opacity: 0.9;
+}
+.wake {
+  stroke: #ffffff;
+  stroke-width: calc(2px * var(--u, 1));
+}
+.boat {
+  position: absolute;
+  left: -25px;
+  top: -50px;
+  width: 50px;
+  height: 100px;
+  transform-origin: 50% 50%;
+  will-change: transform;
+  filter: drop-shadow(0 3px 4px rgb(6 26 43 / 0.45));
+}
+.boat > svg:last-child {
+  width: 100%;
+  height: 100%;
+}
+.boat > svg:first-child {
+  position: absolute;
+  left: -5px;
+  top: 92px;
+  width: 60px;
+  height: 85px;
+  max-width: none;
+  overflow: visible;
+}
+.boat > svg:first-child path {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  opacity: 0.7;
+}
+.marker {
+  position: absolute;
+  left: 0;
+  top: 0;
+  --ring: 20px;
+  --near: 0;
+}
+.marker i {
+  position: absolute;
+  width: var(--ring);
+  height: var(--ring);
+  left: calc(var(--ring) / -2);
+  top: calc(var(--ring) / -2);
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  background: rgb(255 253 245 / calc(0.95 - var(--near) * 6));
+  box-shadow: 0 0 0 1px rgb(9 36 59 / 0.35);
+}
+.marker b {
+  position: absolute;
+  width: 20px;
+  left: -10px;
+  top: -10px;
+  text-align: center;
+  font-size: 0.75rem;
+  line-height: 20px;
+  color: var(--navy);
+  opacity: calc(1 - var(--near) * 3);
+}
+.marker span {
+  position: absolute;
+  top: calc(var(--ring) / 2 + 6px);
+  left: 0;
+  transform: translateX(-50%);
+  padding: 0.1rem 0.55rem 0.15rem;
+  background: var(--paper);
+  color: var(--navy);
+  font: 500 1rem / 1.3 var(--serif);
+  white-space: nowrap;
+  opacity: 0;
+}
+.marker[data-named] span {
+  opacity: 1;
+}
+/* close to the right-hand edge the name hangs back over the land */
+.marker[data-edge] span {
+  transform: translateX(calc(-100% + 1.75rem));
+}
+.scale {
+  position: absolute;
+  right: 0;
+  top: 0;
+  padding: 0.1rem 0.6rem;
+  background: rgb(248 245 235 / 0.9);
+  font-size: 0.75rem;
+}
+
+.flow {
+  position: relative;
+  z-index: 1;
+}
+.column {
+  position: relative;
+  padding: 0 var(--gutter);
+  z-index: 0;
+  background: var(--fill, var(--tone));
+  color: var(--on-tone);
+}
+.column[data-tone="paper"] {
+  --tone: var(--paper);
+  --on-tone: var(--ink);
+  --soft: var(--ink-soft);
+}
+.column[data-tone="sea"] {
+  --tone: var(--navy);
+  --on-tone: #f3f1e7;
+  --soft: #b9cbd4;
+  --focus: var(--glass);
+}
+.column[data-tone="aegean"] {
+  --tone: #06605f;
+  --fill: linear-gradient(var(--navy), var(--tone) 46svh);
+  --on-tone: #fbf9f0;
+  --soft: #cde9e3;
+  --focus: #fff;
+}
+/* Whatever water comes first, the journey starts from the page's own paper. */
+.column[data-first]:not([data-tone="paper"]) {
+  --fill: linear-gradient(var(--paper) calc(var(--depart) - 9svh), var(--tone) var(--depart));
+}
+.column[data-first] .depart {
+  color: var(--ink);
+}
+.depart {
+  min-height: var(--depart);
+  padding-block: 2.5rem 3rem;
+}
+.depart h2 {
+  font-size: var(--step-4);
+}
+.depart p {
+  margin-block: 1.25rem;
+  max-width: 34ch;
+  font-size: var(--step-1);
+}
+.stop {
+  padding-block: 0.5rem 2rem;
+  scroll-margin-top: calc(var(--arrive) - var(--lead));
+}
+.stop h3 {
+  font-size: var(--step-4);
+  letter-spacing: -0.02em;
+}
+.stop .lead {
+  margin-top: 0.6rem;
+  font: italic 400 var(--step-2) / 1.25 var(--serif);
+  color: var(--soft);
+}
+.stop > p:not(.lead) {
+  margin-top: 1rem;
+}
+.scene {
+  margin: 1.75rem calc(var(--gutter) * -1) 0;
+}
+.more {
+  margin-top: 1rem;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+}
+.more summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 3.25rem;
+  padding-block: 0.6rem;
+  list-style: none;
+  font: 600 var(--step-1) / 1.3 var(--serif);
+  cursor: pointer;
+}
+.more summary::-webkit-details-marker {
+  display: none;
+}
+.more summary::after {
+  content: "";
+  flex: none;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-right: 0.3rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-0.2rem) rotate(45deg);
+}
+.more[open] summary::after {
+  transform: translateY(0.15rem) rotate(225deg);
+}
+.more summary:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+.more > div {
+  padding-bottom: 1.5rem;
+}
+.more p + p {
+  margin-top: 0.9rem;
+}
+.more .nearby {
+  margin-top: 1.5rem;
+  font-weight: 600;
+}
+.more li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+  padding-block: 0.35rem;
+}
+.more small {
+  font-size: var(--step--1);
+  color: var(--soft);
+}
+.leg {
+  display: grid;
+  align-items: center;
+  min-height: 46svh;
+  max-width: 24ch;
+  font: italic 400 var(--step-2) / 1.35 var(--serif);
+  color: var(--soft);
+}
+.open {
+  display: grid;
+  align-items: center;
+  min-height: 60svh;
+  padding: 0 var(--gutter);
+  background: linear-gradient(var(--navy-soft), var(--navy));
+  color: #fff;
+}
+.open p {
+  max-width: 14ch;
+  font: 400 var(--step-4) / 1.12 var(--serif);
+  letter-spacing: -0.015em;
+}
+
+@media (min-width: 60rem) {
+  .scale {
+    top: auto;
+    bottom: var(--bar);
+  }
+  .voyage {
+    --stage-top: 4rem;
+    --bar: 4.25rem;
+    --stage-h: calc(100svh - 4rem);
+    --arrive: calc(4rem + 12svh);
+    --depart: calc(100svh - 4rem);
+    --column: calc(max(var(--gutter), (100vw - 100rem) / 2) + clamp(23rem, 29vw, 29rem));
+    display: grid;
+  }
+  .stage,
+  .flow {
+    grid-area: 1 / 1;
+  }
+  .stage {
+    align-self: start;
+  }
+  .flow {
+    z-index: 3;
+    pointer-events: none;
+  }
+  .column {
+    width: var(--column);
+    padding: 0 0 0 max(var(--gutter), calc((100vw - 100rem) / 2));
+    pointer-events: auto;
+  }
+  /* The page dissolves into the painted land, or into open water. */
+  .column {
+    background: none;
+  }
+  .column::before {
+    --side: clamp(5rem, 11vw, 11rem);
+    --top: 0px;
+    --end: 0px;
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 calc(var(--side) * -1) 0 0;
+    background: var(--fill, var(--tone));
+    mask-image:
+      linear-gradient(to left, transparent, #000 var(--side)),
+      linear-gradient(transparent, #000 var(--top), #000 calc(100% - var(--end)), transparent);
+    mask-composite: intersect;
+    pointer-events: none;
+  }
+  .column[data-after-open] {
+    padding-top: 24svh;
+  }
+  .column[data-after-open]::before {
+    --top: 22svh;
+  }
+  .column[data-before-open] {
+    padding-bottom: 14svh;
+  }
+  .column[data-before-open]::before {
+    --end: 22svh;
+  }
+  .column:last-child {
+    padding-bottom: 22svh;
+  }
+  .depart {
+    display: grid;
+    align-content: center;
+    padding-block: 0;
+  }
+  .stop {
+    padding-block: 0;
+  }
+  .scene {
+    margin-inline: 0;
+  }
+  .leg {
+    min-height: 82svh;
+  }
+  .open {
+    align-items: center;
+    justify-items: end;
+    min-height: 135svh;
+    padding: 0 max(var(--gutter), calc((100vw - 100rem) / 2));
+    background: none;
+  }
+  .open p {
+    max-width: min(6.2em, 38vw);
+    font-size: clamp(2.6rem, 5.4vw, 6rem);
+    line-height: 1.02;
+  }
+}
+/* Short landscape screens: the chart scrolls away with the page. */
+@media (max-height: 30rem) and (orientation: landscape) {
+  .voyage {
+    --stage-h: 78svh;
+    --arrive: 1rem;
+    display: block;
+  }
+  .stage {
+    position: relative;
+    top: 0;
+  }
+  .column {
+    background: var(--fill, var(--tone));
+    width: auto;
+    padding-inline: var(--gutter);
+  }
+  .column::before {
+    display: none;
+  }
+  .open {
+    min-height: 70svh;
+    padding: 0 var(--gutter);
+    align-items: center;
+    background: var(--navy);
+  }
+  .leg {
+    min-height: 0;
+    padding-block: 2rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .leg,
+  .open {
+    min-height: 32svh;
+  }
+}
+/* The chart stands still here, so the sentence belongs on the paper and not on the water. */
+@media (prefers-reduced-motion: reduce) and (min-width: 60rem) and (min-height: 30.01rem) {
+  .open {
+    width: var(--column);
+    min-height: 0;
+    padding: 14svh 0 14svh max(var(--gutter), calc((100vw - 100rem) / 2));
+    justify-items: start;
+    color: var(--ink);
+  }
+  .open p {
+    max-width: none;
+    font-size: var(--step-3);
+    line-height: 1.12;
+  }
+}

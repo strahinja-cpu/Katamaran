@@ -1,0 +1,111 @@
+.lead {
+  margin-top: 1.25rem;
+}
+.lead > p {
+  margin-bottom: 1rem;
+  max-width: 42ch;
+  font-size: var(--step-1);
+  line-height: 1.5;
+}
+.map {
+  padding: 0 var(--gutter) 4rem;
+  scroll-margin-top: 1rem;
+}
+.parts {
+  padding: 4rem var(--gutter);
+  background: var(--paper-deep);
+}
+.parts > h2 {
+  font-size: var(--step-4);
+}
+.part {
+  display: grid;
+  gap: 2rem;
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid #c4bca3;
+}
+.partHead h3 {
+  font-size: var(--step-3);
+}
+.partHead p {
+  margin-top: 0.75rem;
+  max-width: 44ch;
+}
+.stops {
+  display: grid;
+  gap: 3rem 2.5rem;
+}
+.stops img {
+  aspect-ratio: 1.55;
+  object-fit: cover;
+  object-position: 78% 50%;
+}
+.stops h4 {
+  margin-top: 1rem;
+  font-size: var(--step-2);
+}
+.title {
+  font: italic 400 var(--step-1) / 1.35 var(--serif);
+  margin-bottom: 0.5rem;
+}
+.stops p {
+  max-width: 56ch;
+}
+.stops details {
+  margin-top: 0.75rem;
+}
+.stops summary {
+  min-height: 2.75rem;
+  padding-block: 0.6rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+.stops details p {
+  padding-bottom: 0.9rem;
+}
+.stops button {
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+@media (min-width: 60rem) {
+  .map {
+    padding-bottom: 7rem;
+  }
+  .parts {
+    padding-block: 7rem;
+  }
+  .part {
+    grid-template-columns: 4fr 8fr;
+    gap: 4rem;
+    margin-top: 5rem;
+    padding-top: 2.5rem;
+  }
+  .stops {
+    grid-template-columns: 1fr 1fr;
+  }
+  .stops article:nth-child(3n) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(5, auto) 1fr;
+    column-gap: 2.5rem;
+    justify-items: start;
+  }
+  .stops article:nth-child(3n) figure {
+    grid-row: 1 / -1;
+  }
+  .stops article:nth-child(3n) > :not(figure) {
+    grid-column: 2;
+  }
+  .stops article:nth-child(3n) h4 {
+    margin-top: 0;
+  }
+  .stops article:only-child {
+    grid-column: 1 / -1;
+  }
+}

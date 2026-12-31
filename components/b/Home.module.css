@@ -1,0 +1,270 @@
+.cover {
+  display: grid;
+  padding-top: 2.5rem;
+}
+.cover h1 {
+  padding-inline: var(--gutter);
+  max-width: 9.2em;
+  font-size: clamp(2.9rem, 0.9rem + 6.4vw, 7.2rem);
+  letter-spacing: -0.028em;
+  line-height: 0.98;
+}
+.standfirst {
+  padding: 1.5rem var(--gutter) 2rem;
+  font-size: 1.15rem;
+  line-height: 1.55;
+}
+.standfirst > p {
+  max-width: 36ch;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.5rem;
+  font-size: var(--step-0);
+}
+.panorama figcaption {
+  padding-inline: var(--gutter);
+  text-align: right;
+}
+.facts {
+  display: grid;
+  gap: 1rem 1.5rem;
+  padding: 1.5rem var(--gutter);
+  order: 1;
+}
+.facts dt {
+  font-size: var(--step--1);
+  color: var(--ink-soft);
+}
+.facts dd {
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.idea,
+.why,
+.suit {
+  display: grid;
+  gap: 2.5rem;
+  padding: 4rem var(--gutter);
+}
+.idea h2,
+.why h2,
+.suit h2 {
+  font-size: var(--step-4);
+}
+.ideaText > p {
+  margin-top: 1.25rem;
+  max-width: 54ch;
+}
+.ideaText > a {
+  margin-top: 0.75rem;
+}
+
+.why {
+  background: var(--paper-deep);
+}
+.deck {
+  margin-inline: calc(var(--gutter) * -1);
+}
+.deck img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 62% 50%;
+}
+.deck figcaption {
+  padding-inline: var(--gutter);
+}
+.why dl {
+  margin-top: 1.5rem;
+}
+.why dl > div {
+  padding-block: 1.1rem;
+  border-top: 1px solid #c9c1a8;
+}
+.why dt {
+  font: 500 var(--step-2) / 1.2 var(--serif);
+}
+.why dd {
+  margin-top: 0.35rem;
+  max-width: 56ch;
+}
+
+.feature {
+  background: var(--turquoise-deep);
+  color: #fbf9f0;
+  --focus: var(--glass);
+}
+.delta img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.feature > div {
+  display: grid;
+  gap: 1.25rem;
+  padding: 2.5rem var(--gutter) 3.5rem;
+}
+.feature h2 {
+  font-size: var(--step-4);
+}
+.feature p {
+  max-width: 48ch;
+  font-size: var(--step-1);
+  line-height: 1.5;
+}
+.feature a {
+  margin-right: 1.75rem;
+  margin-top: 0.75rem;
+}
+
+.suit h3 {
+  font: italic 400 var(--step-2) / 1.2 var(--serif);
+  padding-bottom: 0.75rem;
+  border-bottom: 3px solid var(--turquoise);
+}
+.suit .not h3 {
+  border-color: var(--navy);
+}
+.suit dl > div {
+  padding-block: 0.9rem;
+  border-bottom: 1px solid var(--rule);
+}
+.suit dt {
+  font-weight: 600;
+}
+.suit dd {
+  color: var(--ink-soft);
+}
+.suit > a {
+  justify-self: start;
+}
+
+.ask {
+  display: grid;
+  gap: 1.5rem;
+  padding: 4.5rem var(--gutter);
+  background: var(--navy-soft);
+  color: var(--paper);
+  --focus: var(--glass);
+}
+.ask h2 {
+  font-size: var(--step-4);
+  max-width: 17em;
+}
+.ask p {
+  max-width: 40ch;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 40rem) {
+  .facts {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 60rem) {
+  .cover {
+    grid-template-columns: minmax(15rem, 4fr) 9fr;
+    padding-top: 3.75rem;
+  }
+  .cover h1 {
+    grid-area: 1 / 2;
+    padding-inline: 0 var(--gutter);
+    margin-left: -0.06em;
+  }
+  .standfirst {
+    grid-area: 1 / 1;
+    align-self: end;
+    padding: 0 2.5rem 0.75rem var(--gutter);
+    font-size: 1.1rem;
+  }
+  .facts {
+    grid-column: 1 / -1;
+    order: 0;
+    grid-template-columns: 1.55fr 1.25fr 0.8fr 1.1fr;
+    gap: 2.5rem;
+    margin: 2.25rem var(--gutter) 0;
+    padding: 1rem 0 1.25rem;
+    border-top: 1px solid var(--rule);
+  }
+  .panorama {
+    grid-column: 1 / -1;
+  }
+  .idea {
+    grid-template-columns: 5fr 7fr;
+    gap: 5rem;
+    align-items: center;
+    padding-block: 8rem;
+  }
+  .map {
+    margin-right: calc(var(--gutter) * -1);
+  }
+  .why {
+    grid-template-columns: 5fr 6fr;
+    gap: 6vw;
+    padding-block: 0;
+  }
+  .why > div {
+    padding-block: 6.5rem;
+  }
+  .deck {
+    margin-right: 0;
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+  }
+  .deck picture {
+    flex: 1;
+    min-height: 0;
+    position: relative;
+  }
+  .deck img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    aspect-ratio: auto;
+    object-position: 78% 50%;
+  }
+  .deck figcaption {
+    padding-bottom: 0.75rem;
+  }
+  .why dl > div {
+    padding-block: 1.35rem;
+  }
+  .feature {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    align-items: stretch;
+  }
+  .delta {
+    order: 1;
+  }
+  .delta img {
+    aspect-ratio: 1.45;
+    height: 100%;
+  }
+  .feature > div {
+    align-content: center;
+    padding: 4rem 3.5rem 4rem var(--gutter);
+  }
+  .suit {
+    grid-template-columns: 4fr 4fr 4fr;
+    column-gap: 4rem;
+    padding-block: 8rem;
+  }
+  .suit > h2 {
+    grid-area: 1 / 1;
+  }
+  .suit > a {
+    grid-area: 1 / 1;
+    align-self: end;
+  }
+  .ask {
+    grid-template-columns: 8fr 4fr;
+    gap: 5rem;
+    align-items: end;
+    padding-block: 7.5rem;
+  }
+}
