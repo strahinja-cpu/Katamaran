@@ -1,0 +1,1121 @@
+{
+  "version": "eac-concept-feedback-1",
+  "languages": [
+    "en",
+    "sr"
+  ],
+  "ageScope": "18+ in this proposed pilot only",
+  "intro": {
+    "en": "We are testing an idea. An answer saying you would not go is just as useful. You can finish without sharing contact details. This survey is for adults.",
+    "sr": "Ispitujemo jednu ideju. Jednako nam znači ako kažete da ne biste putovali. Anketu možete završiti bez kontakt podataka. Namenjena je punoletnim osobama."
+  },
+  "summary": {
+    "en": "A proposed one-way voyage by motor catamaran between Belgrade and Greece, with up to ten guests. The working estimate is 20–21 days in either direction, including time in Greece. Timing may vary. Some days could be spent mostly on the water. Cabins may be shared and the internet may drop out. Dates and stops are still open.",
+    "sr": "Predlažemo plovidbu motornim katamaranom u jednom smeru između Beograda i Grčke, za najviše deset putnika. Okvirno trajanje je 20–21 dan po smeru, uključujući boravak u Grčkoj. Trajanje može da varira. Pojedine dane bismo proveli uglavnom u plovidbi. Moguće je deljenje kabine, a internet veza može da se prekida. Termini i usputne stanice još nisu utvrđeni."
+  },
+  "steps": [
+    {
+      "id": 1,
+      "en": "Your travel experience",
+      "sr": "Vaše iskustvo"
+    },
+    {
+      "id": 2,
+      "en": "Time and cabin sharing",
+      "sr": "Vreme i smeštaj"
+    },
+    {
+      "id": 3,
+      "en": "Work and connectivity",
+      "sr": "Rad i internet"
+    },
+    {
+      "id": 4,
+      "en": "Places and activities",
+      "sr": "Mesta i aktivnosti"
+    },
+    {
+      "id": 5,
+      "en": "Your decision",
+      "sr": "Vaša odluka"
+    }
+  ],
+  "questions": [
+    {
+      "step": 1,
+      "id": "country",
+      "type": "one",
+      "label": {
+        "en": "Where do you usually live?",
+        "sr": "U kojoj zemlji obično živite?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "gb",
+          "en": "United Kingdom",
+          "sr": "Ujedinjeno Kraljevstvo"
+        },
+        {
+          "id": "rs",
+          "en": "Serbia",
+          "sr": "Srbija"
+        },
+        {
+          "id": "hr",
+          "en": "Croatia",
+          "sr": "Hrvatska"
+        },
+        {
+          "id": "ba",
+          "en": "Bosnia and Herzegovina",
+          "sr": "Bosna i Hercegovina"
+        },
+        {
+          "id": "me",
+          "en": "Montenegro",
+          "sr": "Crna Gora"
+        },
+        {
+          "id": "si",
+          "en": "Slovenia",
+          "sr": "Slovenija"
+        },
+        {
+          "id": "mk",
+          "en": "North Macedonia",
+          "sr": "Severna Makedonija"
+        },
+        {
+          "id": "eu_other",
+          "en": "Elsewhere in Europe",
+          "sr": "Druga evropska zemlja"
+        },
+        {
+          "id": "other",
+          "en": "Outside Europe",
+          "sr": "Van Evrope"
+        },
+        {
+          "id": "skip",
+          "en": "Prefer not to say",
+          "sr": "Radije ne bih odgovorio/la"
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "id": "age",
+      "type": "one",
+      "label": {
+        "en": "Which age group are you in?",
+        "sr": "Kojoj starosnoj grupi pripadate?"
+      },
+      "required": false,
+      "options": [
+        {
+          "id": "a18",
+          "en": "18–29",
+          "sr": "18–29"
+        },
+        {
+          "id": "a30",
+          "en": "30–39",
+          "sr": "30–39"
+        },
+        {
+          "id": "a40",
+          "en": "40–49",
+          "sr": "40–49"
+        },
+        {
+          "id": "a50",
+          "en": "50–59",
+          "sr": "50–59"
+        },
+        {
+          "id": "a60",
+          "en": "60+",
+          "sr": "60+"
+        },
+        {
+          "id": "skip",
+          "en": "Prefer not to say",
+          "sr": "Radije ne bih odgovorio/la"
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "id": "work",
+      "type": "many",
+      "label": {
+        "en": "Which descriptions apply to how you work today?",
+        "sr": "Šta od navedenog opisuje vaš trenutni način rada?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "remote",
+          "en": "Employee working fully remotely",
+          "sr": "Zaposlenje u potpunosti na daljinu"
+        },
+        {
+          "id": "hybrid",
+          "en": "Employee with hybrid working",
+          "sr": "Hibridno zaposlenje"
+        },
+        {
+          "id": "freelance",
+          "en": "Freelance or self-employed",
+          "sr": "Frilens ili samostalna delatnost"
+        },
+        {
+          "id": "nomad",
+          "en": "I work online while travelling",
+          "sr": "Radim preko interneta dok putujem"
+        },
+        {
+          "id": "onsite",
+          "en": "My work requires my presence on site",
+          "sr": "Posao zahteva prisustvo na radnom mestu"
+        },
+        {
+          "id": "retired",
+          "en": "Retired",
+          "sr": "U penziji"
+        },
+        {
+          "id": "other",
+          "en": "Other or not currently working",
+          "sr": "Drugo ili trenutno ne radim"
+        },
+        {
+          "id": "skip",
+          "en": "Prefer not to say",
+          "sr": "Radije ne bih odgovorio/la"
+        }
+      ],
+      "exclusive": [
+        "skip"
+      ]
+    },
+    {
+      "step": 1,
+      "id": "longest",
+      "type": "one",
+      "label": {
+        "en": "In the past three years, how long was the longest personal trip you paid for, at least in part?",
+        "sr": "U poslednje tri godine, koliko je trajalo vaše najduže privatno putovanje koje ste barem delom sami platili?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "none",
+          "en": "No such trips",
+          "sr": "Nisam imao/la takvih putovanja"
+        },
+        {
+          "id": "1_7",
+          "en": "1–7 days",
+          "sr": "1–7 dana"
+        },
+        {
+          "id": "8_14",
+          "en": "8–14 days",
+          "sr": "8–14 dana"
+        },
+        {
+          "id": "15_20",
+          "en": "15–20 days",
+          "sr": "15–20 dana"
+        },
+        {
+          "id": "21_plus",
+          "en": "21 days or longer",
+          "sr": "21 dan ili duže"
+        },
+        {
+          "id": "skip",
+          "en": "Not sure or prefer not to say",
+          "sr": "Ne znam ili ne želim da odgovorim"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "id": "direction",
+      "type": "one",
+      "label": {
+        "en": "If you were making a one-way trip, which direction would suit you?",
+        "sr": "Kada biste putovali u jednom smeru, koji smer bi vam odgovarao?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "bg_gr",
+          "en": "Belgrade to Greece",
+          "sr": "Beograd → Grčka"
+        },
+        {
+          "id": "gr_bg",
+          "en": "Greece to Belgrade",
+          "sr": "Grčka → Beograd"
+        },
+        {
+          "id": "either",
+          "en": "Either direction",
+          "sr": "Odgovaraju mi oba smera"
+        },
+        {
+          "id": "neither",
+          "en": "Neither",
+          "sr": "Nijedan"
+        },
+        {
+          "id": "unsure",
+          "en": "Not sure",
+          "sr": "Nisam siguran/na"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "id": "duration",
+      "type": "one",
+      "label": {
+        "en": "Within the next two years, how much time could you set aside for one trip, including travel to and from the boat?",
+        "sr": "Koliko biste vremena u naredne dve godine mogli da izdvojite za jedno putovanje, uključujući dolazak do broda i povratak kući?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "none",
+          "en": "I could not take a trip",
+          "sr": "Ne bih mogao/la da putujem"
+        },
+        {
+          "id": "lt14",
+          "en": "Fewer than 14 days",
+          "sr": "Manje od 14 dana"
+        },
+        {
+          "id": "14_19",
+          "en": "14–19 days",
+          "sr": "14–19 dana"
+        },
+        {
+          "id": "20_21",
+          "en": "20–21 days",
+          "sr": "20–21 dan"
+        },
+        {
+          "id": "22_24",
+          "en": "22–24 days",
+          "sr": "22–24 dana"
+        },
+        {
+          "id": "25_plus",
+          "en": "25 days or longer",
+          "sr": "25 dana ili duže"
+        },
+        {
+          "id": "depends",
+          "en": "It depends on the dates",
+          "sr": "Zavisi od termina"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "id": "season",
+      "type": "one",
+      "label": {
+        "en": "Which period would work best for this trip?",
+        "sr": "Koji period bi vam najviše odgovarao za ovo putovanje?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "spring",
+          "en": "April–May",
+          "sr": "April–maj"
+        },
+        {
+          "id": "summer",
+          "en": "June–August",
+          "sr": "Jun–avgust"
+        },
+        {
+          "id": "autumn",
+          "en": "September–October",
+          "sr": "Septembar–oktobar"
+        },
+        {
+          "id": "any",
+          "en": "Any of these",
+          "sr": "Bilo koji od navedenih"
+        },
+        {
+          "id": "none",
+          "en": "None of these",
+          "sr": "Nijedan od navedenih"
+        },
+        {
+          "id": "unsure",
+          "en": "Not sure",
+          "sr": "Nisam siguran/na"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "id": "dates",
+      "type": "one",
+      "label": {
+        "en": "If the embarkation date could move by one or two days and you had five days’ notice, could you still join?",
+        "sr": "Ako bi se datum ukrcavanja pomerio za dan ili dva, a vi to saznali pet dana unapred, da li biste mogli da se priključite?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "yes",
+          "en": "Yes, I could adapt",
+          "sr": "Da, mogu da se prilagodim"
+        },
+        {
+          "id": "costs",
+          "en": "Only if extra travel costs were covered",
+          "sr": "Samo uz pokriće dodatnih troškova prevoza"
+        },
+        {
+          "id": "no",
+          "en": "No, I need a fixed date",
+          "sr": "Ne, potreban mi je fiksan datum"
+        },
+        {
+          "id": "unsure",
+          "en": "It depends on other arrangements",
+          "sr": "Zavisi od drugih obaveza"
+        }
+      ],
+      "note": {
+        "en": "This is a research scenario. No policy on travel costs has been agreed.",
+        "sr": "Ovo je primer za anketu. Pravila o nadoknadi putnih troškova još nisu određena."
+      }
+    },
+    {
+      "step": 2,
+      "id": "party",
+      "type": "one",
+      "label": {
+        "en": "Who would you most likely travel with?",
+        "sr": "Sa kim biste najverovatnije putovali?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "solo",
+          "en": "On my own",
+          "sr": "Samostalno"
+        },
+        {
+          "id": "partner",
+          "en": "A partner",
+          "sr": "Sa partnerom ili partnerkom"
+        },
+        {
+          "id": "friend",
+          "en": "One friend or relative",
+          "sr": "Sa jednom osobom iz porodice ili društva"
+        },
+        {
+          "id": "group",
+          "en": "Two or more others",
+          "sr": "Sa još dve ili više osoba"
+        },
+        {
+          "id": "unsure",
+          "en": "Not sure",
+          "sr": "Nisam siguran/na"
+        },
+        {
+          "id": "none",
+          "en": "I would not take the trip",
+          "sr": "Ne bih išao/la na ovo putovanje"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "id": "cabin",
+      "type": "one",
+      "label": {
+        "en": "Travelling solo, would you share a small cabin with another guest you did not know, in separate berths, for about three weeks?",
+        "sr": "Ako biste putovali sami, da li biste oko tri nedelje delili malu kabinu sa nepoznatom osobom, uz odvojene ležajeve?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "yes",
+          "en": "Yes",
+          "sr": "Da"
+        },
+        {
+          "id": "conditional",
+          "en": "Only under certain conditions",
+          "sr": "Samo pod određenim uslovima"
+        },
+        {
+          "id": "private",
+          "en": "No, I would need a private cabin",
+          "sr": "Ne, potrebna mi je zasebna kabina"
+        },
+        {
+          "id": "unsure",
+          "en": "Not sure",
+          "sr": "Nisam siguran/na"
+        }
+      ],
+      "when": {
+        "id": "party",
+        "in": [
+          "solo",
+          "unsure"
+        ]
+      }
+    },
+    {
+      "step": 2,
+      "id": "cabin_terms",
+      "type": "many",
+      "label": {
+        "en": "What would you need in order to share?",
+        "sr": "Šta bi vam bilo potrebno da prihvatite deljenje kabine?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "same_gender",
+          "en": "A cabin mate of the same gender",
+          "sr": "Osoba istog pola"
+        },
+        {
+          "id": "meet",
+          "en": "A conversation beforehand",
+          "sr": "Prethodni razgovor"
+        },
+        {
+          "id": "photos",
+          "en": "Photos and exact cabin layout",
+          "sr": "Fotografije i tačan raspored kabine"
+        },
+        {
+          "id": "storage",
+          "en": "Secure space for personal items",
+          "sr": "Siguran prostor za lične stvari"
+        },
+        {
+          "id": "other",
+          "en": "Other conditions",
+          "sr": "Drugi uslovi"
+        }
+      ],
+      "when": {
+        "id": "cabin",
+        "in": [
+          "conditional"
+        ]
+      }
+    },
+    {
+      "step": 2,
+      "id": "private",
+      "type": "one",
+      "label": {
+        "en": "If available, would you consider paying a supplement for sole use of a cabin?",
+        "sr": "Ako bi bila dostupna, da li biste razmotrili doplatu za samostalno korišćenje kabine?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "yes",
+          "en": "Yes, depending on the amount",
+          "sr": "Da, zavisno od iznosa"
+        },
+        {
+          "id": "no",
+          "en": "No",
+          "sr": "Ne"
+        },
+        {
+          "id": "unsure",
+          "en": "Not sure",
+          "sr": "Nisam siguran/na"
+        }
+      ],
+      "when": {
+        "id": "cabin",
+        "in": [
+          "private"
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "id": "would_work",
+      "type": "one",
+      "label": {
+        "en": "If you joined this trip, would you plan to work remotely while travelling?",
+        "sr": "Ako biste išli na ovo putovanje, da li biste planirali da usput radite na daljinu?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "yes",
+          "en": "Yes",
+          "sr": "Da"
+        },
+        {
+          "id": "maybe",
+          "en": "Possibly",
+          "sr": "Možda"
+        },
+        {
+          "id": "no",
+          "en": "No",
+          "sr": "Ne"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "id": "hours",
+      "type": "one",
+      "label": {
+        "en": "If you chose to work remotely during the trip, how many hours would you expect to work on a typical working day?",
+        "sr": "Ukoliko biste odlučili da radite na daljinu tokom putovanja, koliko biste sati radili u proseku onim danima kada radite?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "lt2",
+          "en": "Less than 2 hours",
+          "sr": "Manje od 2 sata"
+        },
+        {
+          "id": "2_4",
+          "en": "2 to under 4 hours",
+          "sr": "Od 2 do manje od 4 sata"
+        },
+        {
+          "id": "4_6",
+          "en": "4 to under 6 hours",
+          "sr": "Od 4 do manje od 6 sati"
+        },
+        {
+          "id": "6plus",
+          "en": "6 hours or more",
+          "sr": "6 sati ili više"
+        },
+        {
+          "id": "unsure",
+          "en": "Not sure",
+          "sr": "Nisam siguran/na"
+        }
+      ],
+      "when": {
+        "id": "would_work",
+        "in": [
+          "yes",
+          "maybe"
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "id": "needs",
+      "type": "many",
+      "label": {
+        "en": "If you worked on board, what would you need?",
+        "sr": "Ako biste radili na brodu, šta bi vam za rad bilo potrebno?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "power",
+          "en": "Reliable charging",
+          "sr": "Pouzdano punjenje uređaja"
+        },
+        {
+          "id": "desk",
+          "en": "Table and seat",
+          "sr": "Sto i mesto za sedenje"
+        },
+        {
+          "id": "quiet",
+          "en": "Quiet working area",
+          "sr": "Miran prostor za rad"
+        },
+        {
+          "id": "private",
+          "en": "Privacy for calls",
+          "sr": "Privatnost za razgovore"
+        },
+        {
+          "id": "calls",
+          "en": "Video calls",
+          "sr": "Veza za video-pozive"
+        },
+        {
+          "id": "files",
+          "en": "Large file transfers",
+          "sr": "Prenos velikih fajlova"
+        },
+        {
+          "id": "none",
+          "en": "No special requirements",
+          "sr": "Ništa posebno"
+        },
+        {
+          "id": "unsure",
+          "en": "Not sure",
+          "sr": "Nisam siguran/na"
+        }
+      ],
+      "when": {
+        "id": "would_work",
+        "in": [
+          "yes",
+          "maybe"
+        ]
+      },
+      "exclusive": [
+        "none",
+        "unsure"
+      ]
+    },
+    {
+      "step": 3,
+      "id": "internet",
+      "type": "one",
+      "label": {
+        "en": "How important would reliable internet on board be to your decision to travel?",
+        "sr": "Koliko bi vam pouzdan internet na brodu bio važan pri odluci o putovanju?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "essential",
+          "en": "Essential — I would not travel without it",
+          "sr": "Presudan, bez njega ne bih putovao/la"
+        },
+        {
+          "id": "important",
+          "en": "Important",
+          "sr": "Važan"
+        },
+        {
+          "id": "useful",
+          "en": "Useful but not essential",
+          "sr": "Koristan, ali nije neophodan"
+        },
+        {
+          "id": "irrelevant",
+          "en": "Not important",
+          "sr": "Nije mi važan"
+        },
+        {
+          "id": "unsure",
+          "en": "Not sure",
+          "sr": "Nisam siguran/na"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "id": "outage",
+      "type": "one",
+      "label": {
+        "en": "If the connection dropped for several hours during a working day, how would that affect your plans?",
+        "sr": "Ako bi tokom radnog dana došlo do prekida veze od nekoliko sati, kako bi to uticalo na vaše planove?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "offline",
+          "en": "I could work offline",
+          "sr": "Mogu da radim bez interneta"
+        },
+        {
+          "id": "reschedule",
+          "en": "I could move my work to another time",
+          "sr": "Mogu da promenim vreme rada"
+        },
+        {
+          "id": "backup",
+          "en": "I could travel only with a reliable backup connection",
+          "sr": "Putovao/la bih samo uz pouzdanu rezervnu vezu"
+        },
+        {
+          "id": "no",
+          "en": "I could not take this trip",
+          "sr": "Ne bih mogao/la na ovo putovanje"
+        },
+        {
+          "id": "unsure",
+          "en": "Not sure",
+          "sr": "Nisam siguran/na"
+        }
+      ],
+      "when": {
+        "id": "would_work",
+        "in": [
+          "yes",
+          "maybe"
+        ]
+      }
+    },
+    {
+      "step": 4,
+      "id": "visits",
+      "type": "many",
+      "label": {
+        "en": "If there were time for just three visits ashore, which places would you prioritise? Choose up to three.",
+        "sr": "Ako bi bilo vremena za samo tri obilaska na kopnu, kojim mestima biste dali prednost? Izaberite najviše tri."
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "none",
+          "en": "I would prefer to stay on board",
+          "sr": "Radije bih ostao/la na brodu"
+        },
+        {
+          "id": "unsure",
+          "en": "I need more information",
+          "sr": "Treba mi više informacija"
+        }
+      ],
+      "source": "destinacije.json#surveyVisit",
+      "limit": 3,
+      "exclusive": [
+        "none",
+        "unsure"
+      ],
+      "note": {
+        "en": "This compares possible visits. The programme is still being planned.",
+        "sr": "Poredimo moguće obilaske. Program je još u pripremi."
+      }
+    },
+    {
+      "step": 4,
+      "id": "film",
+      "type": "one",
+      "label": {
+        "en": "Which place would you most like to see in a short animated story?",
+        "sr": "O kom mestu biste najradije pogledali kratak animirani film?"
+      },
+      "required": false,
+      "options": [
+        {
+          "id": "none",
+          "en": "None",
+          "sr": "Ni o jednom"
+        },
+        {
+          "id": "unsure",
+          "en": "Not sure",
+          "sr": "Nisam siguran/na"
+        }
+      ],
+      "source": "destinacije.json#surveyFilm",
+      "note": {
+        "en": "A film can cover a place even if the boat never stops there.",
+        "sr": "O nekom mestu možemo snimiti film i ako se tamo ne zaustavljamo."
+      }
+    },
+    {
+      "step": 4,
+      "id": "experiences",
+      "type": "many",
+      "label": {
+        "en": "Which parts of the experience would matter most to you? Choose up to three.",
+        "sr": "Šta bi vam na ovom putovanju bilo najvažnije? Izaberite najviše tri."
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "history",
+          "en": "History and shore visits",
+          "sr": "Istorija i obilasci na kopnu"
+        },
+        {
+          "id": "scenery",
+          "en": "Scenery, nature and wildlife",
+          "sr": "Predeli, priroda i životinje"
+        },
+        {
+          "id": "swim",
+          "en": "Time to swim and visit islands",
+          "sr": "Kupanje i obilazak ostrva"
+        },
+        {
+          "id": "community",
+          "en": "Getting to know a small group",
+          "sr": "Upoznavanje ljudi u maloj grupi"
+        },
+        {
+          "id": "skills",
+          "en": "Learning basic boating skills",
+          "sr": "Osnovne veštine na brodu"
+        },
+        {
+          "id": "rest",
+          "en": "Quiet time to myself",
+          "sr": "Mir i vreme za sebe"
+        },
+        {
+          "id": "work",
+          "en": "Combining work and travel",
+          "sr": "Kombinacija rada i putovanja"
+        },
+        {
+          "id": "camp",
+          "en": "Optional camping and outdoor skills",
+          "sr": "Kampovanje po želji i veštine u prirodi"
+        },
+        {
+          "id": "fishing",
+          "en": "Optional river or sea fishing",
+          "sr": "Pecanje na reci ili moru po želji"
+        },
+        {
+          "id": "cook",
+          "en": "Local food and cooking together",
+          "sr": "Lokalna kuhinja i zajedničko kuvanje"
+        },
+        {
+          "id": "other",
+          "en": "Something else",
+          "sr": "Nešto drugo"
+        },
+        {
+          "id": "none",
+          "en": "None of these",
+          "sr": "Ništa od navedenog"
+        }
+      ],
+      "limit": 3,
+      "exclusive": [
+        "none"
+      ]
+    },
+    {
+      "step": 5,
+      "id": "concept_interest",
+      "type": "one",
+      "label": {
+        "en": "Based on what you have seen, how interested are you in taking a journey like this?",
+        "sr": "Koliko vas, na osnovu ovog predloga, zanima ovakvo putovanje?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "very",
+          "en": "Very interested",
+          "sr": "Veoma me zanima"
+        },
+        {
+          "id": "some",
+          "en": "Somewhat interested",
+          "sr": "Donekle me zanima"
+        },
+        {
+          "id": "neutral",
+          "en": "Neither interested nor uninterested",
+          "sr": "Svejedno mi je"
+        },
+        {
+          "id": "little",
+          "en": "Not very interested",
+          "sr": "Ne zanima me naročito"
+        },
+        {
+          "id": "none",
+          "en": "Not at all interested",
+          "sr": "Uopšte me ne zanima"
+        },
+        {
+          "id": "unknown",
+          "en": "I need more information",
+          "sr": "Potrebno mi je više informacija"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "id": "barrier",
+      "type": "one",
+      "label": {
+        "en": "What would be your single biggest reason for deciding against this trip?",
+        "sr": "Koji bi bio glavni razlog da odustanete od ovog putovanja?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "price",
+          "en": "Total cost including extras",
+          "sr": "Ukupna cena sa dodatnim troškovima"
+        },
+        {
+          "id": "length",
+          "en": "Length of the trip",
+          "sr": "Trajanje putovanja"
+        },
+        {
+          "id": "dates",
+          "en": "Dates, flights or delays",
+          "sr": "Datumi, letovi ili kašnjenja"
+        },
+        {
+          "id": "cabin",
+          "en": "Shared cabins or limited privacy",
+          "sr": "Deljenje kabine ili manjak privatnosti"
+        },
+        {
+          "id": "internet",
+          "en": "Connectivity or working conditions",
+          "sr": "Internet ili uslovi za rad"
+        },
+        {
+          "id": "sea",
+          "en": "Long passages or seasickness",
+          "sr": "Duga plovidba ili morska bolest"
+        },
+        {
+          "id": "trust",
+          "en": "Trust in the operator or safety",
+          "sr": "Poverenje u organizatora ili bezbednost"
+        },
+        {
+          "id": "route",
+          "en": "The proposed route or activities",
+          "sr": "Predložena ruta ili aktivnosti"
+        },
+        {
+          "id": "group",
+          "en": "Group travel",
+          "sr": "Grupno putovanje"
+        },
+        {
+          "id": "missing",
+          "en": "I need more information",
+          "sr": "Nedovoljno informacija"
+        },
+        {
+          "id": "none",
+          "en": "No major obstacle",
+          "sr": "Nemam većih prepreka"
+        },
+        {
+          "id": "other",
+          "en": "Another reason",
+          "sr": "Drugi razlog"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "id": "next",
+      "type": "one",
+      "label": {
+        "en": "If a detailed itinerary, dates and final costs were available, what would you most likely do next?",
+        "sr": "Kada biste znali detaljan program, datume i konačne troškove, šta biste najverovatnije uradili?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "quote",
+          "en": "Request a written quote",
+          "sr": "Zatražio/la bih pisanu ponudu"
+        },
+        {
+          "id": "talk",
+          "en": "Ask to speak to the organiser",
+          "sr": "Zatražio/la bih razgovor sa organizatorom"
+        },
+        {
+          "id": "read",
+          "en": "Read the details without contacting anyone",
+          "sr": "Pročitao/la bih detalje bez kontakta"
+        },
+        {
+          "id": "nothing",
+          "en": "Take no further action",
+          "sr": "Ne bih ništa preduzeo/la"
+        },
+        {
+          "id": "unsure",
+          "en": "Not sure",
+          "sr": "Nisam siguran/na"
+        }
+      ],
+      "note": {
+        "en": "This answer does not sign you up for messages.",
+        "sr": "Ovim odgovorom se ne prijavljujete za poruke."
+      }
+    },
+    {
+      "step": 5,
+      "id": "sailing",
+      "type": "one",
+      "label": {
+        "en": "After a trip ending in Greece, would you consider paying a local operator separately for a few days of sailing if conditions allowed?",
+        "sr": "Posle putovanja koje se završava u Grčkoj, da li biste razmotrili još nekoliko dana jedrenja uz posebno plaćanje lokalnom organizatoru, ako uslovi dozvole?"
+      },
+      "required": true,
+      "options": [
+        {
+          "id": "yes",
+          "en": "Yes",
+          "sr": "Da"
+        },
+        {
+          "id": "depends",
+          "en": "Depends on price and dates",
+          "sr": "Zavisi od cene i termina"
+        },
+        {
+          "id": "no",
+          "en": "No",
+          "sr": "Ne"
+        },
+        {
+          "id": "unsure",
+          "en": "Not sure",
+          "sr": "Nisam siguran/na"
+        }
+      ],
+      "when": {
+        "id": "direction",
+        "in": [
+          "bg_gr",
+          "either",
+          "unsure"
+        ]
+      }
+    },
+    {
+      "step": 5,
+      "id": "comment",
+      "type": "text",
+      "label": {
+        "en": "What, if anything, would you change about this trip? Please leave out names and contact details.",
+        "sr": "Ako biste nešto promenili na ovom putovanju, šta bi to bilo? Izostavite imena i kontakt podatke."
+      },
+      "required": false,
+      "maxLength": 500
+    }
+  ]
+}

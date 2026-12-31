@@ -1,0 +1,658 @@
+{
+  "version": "eac-1",
+  "notes": "Editorial subjects only. No coordinates, guaranteed calls or navigation data. Group 04 is unordered.",
+  "kinds": {
+    "endpoint": {
+      "en": "Proposed start or finish",
+      "sr": "Predloženi početak ili kraj"
+    },
+    "visit": {
+      "en": "Possible visit",
+      "sr": "Moguć obilazak"
+    },
+    "land": {
+      "en": "Possible land excursion",
+      "sr": "Moguć izlet kopnom"
+    },
+    "view": {
+      "en": "Possible view from the water",
+      "sr": "Moguć pogled sa vode"
+    },
+    "story": {
+      "en": "Film subject only",
+      "sr": "Samo tema za film"
+    },
+    "waypoint": {
+      "en": "Route reference",
+      "sr": "Orijentir na ruti"
+    }
+  },
+  "stages": {
+    "01": {
+      "en": "Belgrade and the Iron Gates",
+      "sr": "Beograd i Đerdap"
+    },
+    "02": {
+      "en": "The Lower Danube",
+      "sr": "Donji Dunav"
+    },
+    "03": {
+      "en": "The Black Sea and the Turkish Straits",
+      "sr": "Crno more i turski moreuzi"
+    },
+    "04": {
+      "en": "The Greek coast and islands",
+      "sr": "Grčka obala i ostrva"
+    }
+  },
+  "items": [
+    {
+      "stage": "01",
+      "id": "belgrade",
+      "name": {
+        "en": "Belgrade",
+        "sr": "Beograd"
+      },
+      "kind": "endpoint",
+      "storyQuestion": {
+        "en": "At the confluence, what does the city look like on the last evening before departure?",
+        "sr": "Kako izgleda veče na ušću pre jutarnjeg polaska?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "01",
+      "id": "vinca",
+      "name": {
+        "en": "Vinča – Belo Brdo",
+        "sr": "Vinča – Belo brdo"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "What can a fragment of pottery tell us about an ordinary day beside the prehistoric Danube?",
+        "sr": "Šta nam komad keramike govori o jednom danu na praistorijskom Dunavu?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "01",
+      "id": "smederevo",
+      "name": {
+        "en": "Smederevo Fortress",
+        "sr": "Smederevska tvrđava"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "Why build a medieval capital between two rivers?",
+        "sr": "Zašto je srednjovekovna prestonica nastala između dve reke?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "01",
+      "id": "golubac",
+      "name": {
+        "en": "Golubac Fortress",
+        "sr": "Golubačka tvrđava"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "From the water, can you see why these towers stood at the entrance to the gorge?",
+        "sr": "Da li se sa reke bolje vidi zašto kule čuvaju baš ulaz u klisuru?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "01",
+      "id": "lepenski-vir",
+      "name": {
+        "en": "Lepenski Vir",
+        "sr": "Lepenski Vir"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "What do the house plans and stone sculptures reveal about life by the river?",
+        "sr": "Šta nam osnove kuća i kamene skulpture otkrivaju o životu kraj reke?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "01",
+      "id": "iron-gates",
+      "name": {
+        "en": "Iron Gates · Đerdap Gorge",
+        "sr": "Đerdapska klisura"
+      },
+      "kind": "view",
+      "storyQuestion": {
+        "en": "What changed for river crews when the Danube narrowed between cliffs?",
+        "sr": "Kako se menjala plovidba kada bi se Dunav suzio između stena?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "01",
+      "id": "tabula-traiana",
+      "name": {
+        "en": "Trajan’s Plaque",
+        "sr": "Trajanova tabla"
+      },
+      "kind": "view",
+      "storyQuestion": {
+        "en": "What traces did a Roman riverside road leave on the rock face?",
+        "sr": "Kakve tragove rimskog puta možemo pronaći u steni kraj Dunava?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "01",
+      "id": "kladovo",
+      "name": {
+        "en": "Kladovo",
+        "sr": "Kladovo"
+      },
+      "kind": "waypoint",
+      "storyQuestion": {
+        "en": "What would a local river pilot notice here?",
+        "sr": "Šta bi nam ovde pokazao lokalni poznavalac Dunava?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "01",
+      "id": "prahovo",
+      "name": {
+        "en": "Prahovo",
+        "sr": "Prahovo"
+      },
+      "kind": "waypoint",
+      "storyQuestion": {
+        "en": "How does a river port shape everyday life on shore?",
+        "sr": "Kako rečna luka menja svakodnevni život na obali?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "02",
+      "id": "vidin",
+      "name": {
+        "en": "Vidin · Baba Vida",
+        "sr": "Vidin · Baba Vida"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "How was a fortress supplied from the river?",
+        "sr": "Kako se tvrđava snabdevala sa reke?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "02",
+      "id": "ruse",
+      "name": {
+        "en": "Ruse",
+        "sr": "Ruse"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "Which details in the old streets hint at life in a Danube trading city?",
+        "sr": "Šta detalji na fasadama govore o nekadašnjoj trgovini na Dunavu?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "02",
+      "id": "silistra",
+      "name": {
+        "en": "Silistra",
+        "sr": "Silistra"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "What survives of Roman Durostorum in the modern town?",
+        "sr": "Koji se tragovi rimskog Durostoruma mogu videti u današnjem gradu?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "02",
+      "id": "braila",
+      "name": {
+        "en": "Brăila",
+        "sr": "Brajila"
+      },
+      "kind": "waypoint",
+      "storyQuestion": {
+        "en": "What might the old quays tell us about river trade?",
+        "sr": "Šta bi nam stari kej mogao ispričati o trgovini na reci?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "02",
+      "id": "tulcea",
+      "name": {
+        "en": "Tulcea",
+        "sr": "Tulča"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "How does life change where the river begins to split?",
+        "sr": "Kako se menja život tamo gde se Dunav račva?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "02",
+      "id": "delta",
+      "name": {
+        "en": "Romanian Danube Delta",
+        "sr": "Delta Dunava u Rumuniji"
+      },
+      "kind": "view",
+      "storyQuestion": {
+        "en": "Can you recognise the birds above the reeds by their silhouettes?",
+        "sr": "Možete li da prepoznate ptice iznad trske samo po silueti?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "02",
+      "id": "sulina",
+      "name": {
+        "en": "Sulina",
+        "sr": "Sulina"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "What does it mean to grow up between a river and the open sea?",
+        "sr": "Kako je odrastati između velike reke i otvorenog mora?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "03",
+      "id": "black-sea",
+      "name": {
+        "en": "Black Sea",
+        "sr": "Crno more"
+      },
+      "kind": "waypoint",
+      "storyQuestion": {
+        "en": "What changes aboard a boat when the riverbanks disappear?",
+        "sr": "Šta se menja na brodu kada obale nestanu iz vidokruga?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "03",
+      "id": "nessebar",
+      "name": {
+        "en": "Nessebar · Old Town",
+        "sr": "Nesebar · stari grad"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "How did centuries of life fit on one small peninsula?",
+        "sr": "Kako su se vekovi života smestili na jedno malo poluostrvo?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "03",
+      "id": "bosphorus",
+      "name": {
+        "en": "Bosphorus",
+        "sr": "Bosfor"
+      },
+      "kind": "view",
+      "storyQuestion": {
+        "en": "What can you see on the two shores as Istanbul comes into view?",
+        "sr": "Šta se sa vode uočava na dvema obalama Istanbula?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "03",
+      "id": "istanbul",
+      "name": {
+        "en": "Istanbul",
+        "sr": "Istanbul"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "What traces have different eras left on the city’s skyline?",
+        "sr": "Kako su različita razdoblja promenila obrise grada?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "03",
+      "id": "marmara",
+      "name": {
+        "en": "Sea of Marmara",
+        "sr": "Mramorno more"
+      },
+      "kind": "waypoint",
+      "storyQuestion": {
+        "en": "How does a sea between two straits connect distant ports?",
+        "sr": "Kako more između dva moreuza povezuje daleke luke?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "03",
+      "id": "dardanelles",
+      "name": {
+        "en": "Dardanelles · Çanakkale",
+        "sr": "Dardaneli · Čanakale"
+      },
+      "kind": "view",
+      "storyQuestion": {
+        "en": "Why has this passage mattered to generations of seafarers?",
+        "sr": "Zašto je ovaj prolaz bio toliko važan generacijama pomoraca?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "03",
+      "id": "aegean",
+      "name": {
+        "en": "Aegean Sea",
+        "sr": "Egejsko more"
+      },
+      "kind": "waypoint",
+      "storyQuestion": {
+        "en": "Which island would you look for on the horizon first?",
+        "sr": "Koje biste ostrvo prvo potražili na horizontu?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "hilandar",
+      "name": {
+        "en": "Hilandar Monastery",
+        "sr": "Manastir Hilandar"
+      },
+      "kind": "story",
+      "storyQuestion": {
+        "en": "What connects Saint Sava, Saint Simeon and the story of Hilandar?",
+        "sr": "Kako su Sveti Sava i Sveti Simeon povezani sa pričom o Hilandaru?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "athos",
+      "name": {
+        "en": "Mount Athos",
+        "sr": "Sveta Gora · Atos"
+      },
+      "kind": "view",
+      "storyQuestion": {
+        "en": "What can the coastal monasteries tell us about monastic life?",
+        "sr": "Šta manastiri uz obalu govore o životu svetogorskih monaha?"
+      },
+      "surveyVisit": false,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "kakovo",
+      "name": {
+        "en": "Kakovo · Hilandar dependency",
+        "sr": "Kakovo · hilandarski metoh"
+      },
+      "kind": "land",
+      "storyQuestion": {
+        "en": "How does a monastic estate outside Athos connect to Hilandar?",
+        "sr": "Kako je imanje van Svete Gore povezano sa Hilandarom?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "zygos",
+      "name": {
+        "en": "Zygos Monastery · Frangokastro",
+        "sr": "Manastir Zigos · Frangokastro"
+      },
+      "kind": "land",
+      "storyQuestion": {
+        "en": "Can a floor plan reveal the rhythms of a medieval monastery?",
+        "sr": "Možemo li iz rasporeda prostorija da naslutimo dan u srednjovekovnom manastiru?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "philippi",
+      "name": {
+        "en": "Ancient Philippi",
+        "sr": "Antički Filipi"
+      },
+      "kind": "land",
+      "storyQuestion": {
+        "en": "How do the theatre and the remains of churches tell different chapters of one city’s past?",
+        "sr": "Kako pozorište i ostaci crkava pričaju različita poglavlja istorije jednog grada?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "thessaloniki",
+      "name": {
+        "en": "Thessaloniki",
+        "sr": "Solun"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "Which layers of the old city are still visible on a walk from the waterfront?",
+        "sr": "Koje tragove starog grada danas otkriva šetnja od solunske obale?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "kavala",
+      "name": {
+        "en": "Kavala",
+        "sr": "Kavala"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "What does the view from the old town reveal about its harbour?",
+        "sr": "Šta pogled iz starog grada otkriva o luci?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "amphipolis",
+      "name": {
+        "en": "Amphipolis",
+        "sr": "Amfipolis"
+      },
+      "kind": "land",
+      "storyQuestion": {
+        "en": "What questions does the stone lion still leave open?",
+        "sr": "Koja pitanja još uvek postavlja kameni lav iz Amfipolisa?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "samothrace",
+      "name": {
+        "en": "Samothrace",
+        "sr": "Samotraki"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "How does the landscape frame the Sanctuary of the Great Gods?",
+        "sr": "Kako priroda uokviruje Svetilište velikih bogova?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "lemnos",
+      "name": {
+        "en": "Lemnos · Myrina",
+        "sr": "Lemnos · Mirina"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "What can be seen from the castle above Myrina?",
+        "sr": "Šta se vidi sa tvrđave iznad Mirine?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "thasos",
+      "name": {
+        "en": "Thasos",
+        "sr": "Tasos"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "What once left the island’s ancient harbours?",
+        "sr": "Šta se nekada izvozilo iz starih ostrvskih luka?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "halkidiki",
+      "name": {
+        "en": "Halkidiki",
+        "sr": "Halkidiki"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "How did the shape of this coast influence the places people built?",
+        "sr": "Kako je oblik obale uticao na nastanak naselja?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "ouranoupoli",
+      "name": {
+        "en": "Ouranoupoli",
+        "sr": "Uranopolis"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "What stories surround the tower beside the harbour?",
+        "sr": "Koje se priče vezuju za kulu pored luke?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "ammouliani",
+      "name": {
+        "en": "Ammouliani",
+        "sr": "Amuljani"
+      },
+      "kind": "visit",
+      "storyQuestion": {
+        "en": "What does a quiet afternoon on an island so close to the mainland feel like?",
+        "sr": "Kako izgleda mirno popodne na ostrvu tako blizu kopna?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    },
+    {
+      "stage": "04",
+      "id": "stagira",
+      "name": {
+        "en": "Ancient Stagira",
+        "sr": "Antička Stagira"
+      },
+      "kind": "land",
+      "storyQuestion": {
+        "en": "What would a young Aristotle have seen from this hillside above the sea?",
+        "sr": "Šta je mladi Aristotel mogao da vidi sa ovog brda iznad mora?"
+      },
+      "surveyVisit": true,
+      "surveyFilm": true,
+      "media": null
+    }
+  ]
+}
